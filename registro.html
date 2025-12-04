@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos</title>
+<link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+    <h1>FORMULARIO DE CONTACTO</h1>
+
+    <form>
+        
+        <h2>Regístrese para reservar</h2>
+        <label for="nombre" >Nombre y Apellido <span>*</span></label>
+        <input type="text" id="nombre" placeholder="Ingrese su nombre" name="nombre" required>
+        <label for="documento_id" >Identificación <span>*</span></label>
+        <input type="text" id="document_id" placeholder="Ingrese su identificación sin puntos" name="identificacion" title="Ingrese su número de identificación sin puntos" required>
+        <label for="correo" >Email <span>*</span></label>
+        <input type="email" id="correo" placeholder="Ingrese su correo" name="correo" required>
+        <label for="N_telefono">Teléfono <span>*</span></label>
+        <input type="tel" id="N_telefono" placeholder="Ingrese su numero de telefono" name="teléfono" required>
+        <label for="contraseña">Ingrese contraseña <span>*</span></label>
+        <input type="password" placeholder="Ingrese su contraseña" name="contraseña" required>
+        <label for="rep_contraseña" >Confirme contraseña <span>*</span></label>
+        <input type="password" id="rep_contraseña" placeholder="Confirmar contraseña" name="rep_contraseña" required>
+        <label>
+            <input type="checkbox" name="terminos" value="aceptado">
+            Acepto los términos y condiciones
+        </label>
+        <input type="submit" class="boton" value="Enviar">
+    </form>
+
+    <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-col">
+      <img src="imagenes/logo.png" alt="Logo" class="footer-logo">
+      <h3>Tu Agencia de Turismo</h3>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <p>Dirección: Bocagrande, Cartagena, Av, El Laguito</p>
+      <p>Email: citytouragencia@turismo.com</p>
+      <p>WhatsApp: +57 3228242747</p>
+    </div>
+    <div class="footer-col">
+      <h4>Enlaces</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#quienes">Quienes Somos</a></li>
+        <li><a href="#planes">Planes y Promociones</a></li>
+        <li><a href="#contacto">Contáctanos</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ===== POLÍTICAS ===== -->
+  <div class="policies">
+    <a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a>
+  </div>
+
+</body>
+</html>

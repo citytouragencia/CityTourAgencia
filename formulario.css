@@ -1,0 +1,140 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+min-height: 100vh;
+display:flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-image: url(imagenes/cartagena.webp);
+}
+
+h1 {
+    text-align: center;
+    color:darkred;
+    font-size: 50px;
+    margin-bottom: 5px;
+    margin-top: 80px;
+    }
+
+form {
+
+    background-color: rgba(128, 128, 128, 0.8);
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    width: 300 px;
+    margin: 100px;
+    text-align: center;
+
+}
+
+label {
+    text-align: left;
+    font-size: 18px;
+}
+
+h2 {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 30px;
+    margin-bottom: 55px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 30px;
+    background-color: whitesmoke;
+    border: 2px solid #8c8c8c;
+    margin-bottom: 20px;
+    font-size: 16px;
+    color:black;
+}
+
+span {
+    color: darkred;
+}
+
+    
+.boton {
+    background-color: black;
+    color: white;
+    padding: 5%;
+    width: 50%;
+    border-radius: 10%;
+    margin: 0 auto;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.boton:hover {
+    background-color: darkred;
+    cursor:pointer;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background:#0077b6;
+  color: #fff;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 40px 10%;
+  align-self: stretch;
+  width: 100%;
+}
+
+.footer-col h4,
+.footer-col h3 {
+  margin-bottom: 15px;
+}
+
+.footer-logo {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-col ul li a:hover {
+  text-decoration: underline;
+}
+
+/* ===== POLÍTICAS ===== */
+.policies {
+  background:#023e8a;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.policies a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.policies a:hover {
+  text-decoration: underline;
+}
